@@ -1,0 +1,47 @@
+# required fields
+api_key: YOUR_API_KEY_HERE
+api_secret: YOUR_API_SECRET_HERE
+ws_url: wss://livekit.example.com
+redis:
+  address: localhost:6379
+  username: ""
+  password: ""
+  db: 0
+
+# logging (this build may still show INFO only; that's fine)
+log_level: debug
+
+# SIP signaling
+sip_port: 5060
+
+# RTP media
+rtp_port: 10000-20000
+
+use_external_ip: true
+
+flood_protection:
+  # enabled: true
+  # invites_per_second: 1000
+  # burst: 1000
+  enabled: false
+
+# ADD ONLY THIS SECTION with YOUR real SIP provider details:
+#trunks:
+#  - trunk_id: "xxxxxxxxxxxxx"
+#    name: "Outbound Trunk"
+#    outbound_enabled: true
+#    host: "sip.twilio.com"              # Your actual SIP provider host
+#    port: 5060
+#    transport: "udp"
+#    username: "xxxxxxxxxxxxxxxxxxxx"        # Your actual Twilio Account SID
+#    password: "xxxxxxxxxxxxxxxxxxxxx"    # Your actual Twilio Auth Token
+
+# Working trunk configuration
+#trunks:
+#  - trunk_id: "xxxxxxxxxxxxxxx"
+#    name: "xxxxxxxxxxxxxxxxxx"
+#    host: "xxxxxxxxxxxxxxxx.pstn.twilio.com"
+#    port: 5060
+#    transport: "udp"
+#    username: "xxxxxxxxxxxxxxx"
+#    password: "xxxxxxxxxxxxxxx"

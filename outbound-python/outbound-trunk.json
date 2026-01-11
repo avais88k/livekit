@@ -1,0 +1,11 @@
+{
+    "trunk": {
+        "name": "_livekit",
+        "address": "xxxxxxxx.pstn.twilio.com",
+        "numbers": [
+            "+xxxxxxxxxxxxxxx"
+        ],
+        "auth_username": "xxxxxxxx",
+        "auth_password": "xxxxxxxxxxxxxxxx"
+    }
+}

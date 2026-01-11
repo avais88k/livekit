@@ -1,0 +1,16 @@
+# LiveKit Agent Dependencies
+livekit>=1.0
+livekit-agents[openai,deepgram,cartesia,silero,turn_detector]~=1.0
+livekit-plugins-noise-cancellation~=0.2
+
+# Environment and Configuration
+python-dotenv~=1.0
+
+# Webhook Server Dependencies
+fastapi~=0.104
+uvicorn[standard]~=0.24
+aiohttp~=3.9
+
+# Optional: For JSON formatting in curl tests
+# Uncomment if you want pretty JSON output for testing
+# jq  # Note: This might need to be installed via system package manager instead
